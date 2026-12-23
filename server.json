@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.panghou/ggaid-mcp",
+  "title": "GGAID — Live Roblox & Steam Game Analytics",
+  "description": "Free read-only remote MCP server for live Roblox & Steam player counts, surging games, verified Roblox promo codes, comparisons, and SteamID/VAC lookups.",
+  "repository": {
+    "url": "https://github.com/panghou/ggaid-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.ggaid.com/api/mcp"
+    }
+  ]
+}
